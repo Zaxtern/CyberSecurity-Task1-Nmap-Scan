@@ -1,0 +1,16 @@
+1 .# Nmap 7.99 scan initiated Fri Jul  3 19:19:06 2026 as: /usr/lib/nmap/nmap -sS -oN scan_results.txt 192.168.64.3/24
+2 . Nmap scan report for 192.168.64.1
+3 .Host is up (0.00028s latency).
+4 .Not shown: 997 closed tcp ports (reset)
+5 .PORT     STATE SERVICE
+6 .53/tcp   open  domain
+7 .5000/tcp open  upnp
+8 .7000/tcp open  afs3-fileserver
+9 .MAC Address: 6A:5E:DD:A0:1F:64 (Unknown)
+10 .
+11 .Nmap scan report for 192.168.64.3
+12 .Host is up.
+13 .All 1000 scanned ports on 192.168.64.3 are in ignored states.
+14 .Not shown: 1000 filtered tcp ports (no-response)
+15 .
+16 .# Nmap done at Fri Jul  3 19:22:30 2026 -- 256 IP addresses (2 hosts up) scanned in 204.52 seconds
